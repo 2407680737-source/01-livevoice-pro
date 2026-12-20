@@ -1,0 +1,36 @@
+# 本地配置与签名
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+*.pfx
+*.der
+*.properties
+secrets/
+private/
+credentials*
+# 开发环境与交付物
+.idea/
+.gradle/
+node_modules/
+build/
+dist/
+*.class
+*.jar
+*.apk
+*.aab
+*.zip
+*.db
+*.sqlite*
+*.log
+*.mp3
+*.pcm
+*.wav
+*.mp4
+*.ndjson
+*.json
+*.csv
+*.txt
